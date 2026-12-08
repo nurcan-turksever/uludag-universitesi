@@ -1,0 +1,710 @@
+/* =========================================================
+   Kahve Dünyası – Ortak Stil Dosyası (1920px masaüstü tasarım)
+   ========================================================= */
+
+@font-face {
+  font-family: 'Lexend Deca';
+  src: url('../fonts/LexendDeca-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --kahve-koyu: #4A2413;
+  --kahve-baslik: #8B4A2B;
+  --turuncu: #D98F4E;
+  --kart-zemin: #F3F3F3;
+  --footer-zemin: #C9B8A5;
+  --cizgi: #555555;
+  /* Tasarımdan ölçülen içerik genişliği. 1200px istersen sadece bu satırı değiştir. */
+  --konteyner: 1400px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Lexend Deca', Arial, Helvetica, sans-serif;
+  font-weight: 400;
+  color: var(--kahve-koyu);
+  background: #FFFFFF;
+  min-width: 1400px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  border: 0;
+  cursor: pointer;
+}
+
+h1, h2, h3, p {
+  margin: 0;
+}
+
+.konteyner {
+  width: 100%;
+  max-width: var(--konteyner);
+  margin: 0 auto;
+}
+
+/* ---------- Ortak turuncu buton ---------- */
+.buton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--turuncu);
+  color: #FFFFFF;
+  border-radius: 999px;
+  transition: filter .2s ease;
+}
+
+.buton:hover {
+  filter: brightness(.93);
+}
+
+/* =========================================================
+   ÜST ŞERİT
+   ========================================================= */
+.ust-serit {
+  display: flex;
+  align-items: stretch;
+  height: 95px;
+  border-bottom: 1px solid var(--cizgi);
+}
+
+.ust-magaza {
+  width: 255px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding-left: 71px;
+  border-right: 1px solid var(--cizgi);
+}
+
+.ust-magaza img {
+  height: 34px;
+  width: auto;
+}
+
+.ust-telefon {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-left: 50px;
+  font-size: 20px;
+  color: #555555;
+}
+
+.ust-telefon img {
+  height: 30px;
+  width: auto;
+}
+
+.ust-sag {
+  display: flex;
+  align-items: stretch;
+  margin-left: auto;
+}
+
+.ust-uye {
+  display: flex;
+  align-items: center;
+  margin-right: 27px;
+  font-size: 28px;
+  color: #000000;
+  white-space: nowrap;
+}
+
+.ust-dil {
+  width: 233px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-left: 78px;
+  border-left: 1px solid var(--cizgi);
+  font-size: 28px;
+  color: #000000;
+}
+
+.ust-dil::after {
+  content: "";
+  width: 9px;
+  height: 9px;
+  margin-top: -4px;
+  border-right: 2px solid #000000;
+  border-bottom: 2px solid #000000;
+  transform: rotate(45deg);
+}
+
+/* =========================================================
+   ANA MENÜ
+   ========================================================= */
+.ana-menu .konteyner {
+  display: flex;
+  align-items: center;
+  padding-top: 28px;
+}
+
+.logo img {
+  width: 138px;
+  height: 138px;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  margin-left: 44px;
+}
+
+.menu a {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--kahve-koyu);
+  white-space: nowrap;
+}
+
+.menu a:hover {
+  color: var(--turuncu);
+}
+
+.menu-ikonlar {
+  display: flex;
+  align-items: center;
+  margin-left: 105px;
+}
+
+.menu-ikonlar img {
+  height: 44px;
+  width: auto;
+}
+
+.menu-ikonlar a + a {
+  margin-left: 10px;
+}
+
+.menu-ikonlar a:last-child {
+  margin-left: 25px;
+}
+
+/* =========================================================
+   ANA SAYFA – HERO
+   ========================================================= */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.hero-metin {
+  padding-top: 59px;
+  white-space: nowrap;
+}
+
+.hero-ust-baslik {
+  padding-left: 7px;
+  font-size: 50px;
+  font-weight: 400;
+  line-height: 60px;
+  color: var(--kahve-baslik);
+}
+
+.hero-baslik {
+  margin-top: 10px;
+  font-size: 70px;
+  font-weight: 700;
+  line-height: 88px;
+  color: var(--kahve-koyu);
+}
+
+.hero-aciklama {
+  margin-top: 7px;
+  padding-left: 7px;
+  font-size: 26px;
+  line-height: 48px;
+  color: #6B3A22;
+}
+
+.hero-buton {
+  margin-top: 43px;
+  width: 347px;
+  height: 96px;
+  font-size: 28px;
+}
+
+.hero-gorsel img {
+  width: 405px;
+  height: auto;
+}
+
+/* =========================================================
+   BÖLÜM BAŞLIKLARI
+   ========================================================= */
+.bolum-baslik {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 48px;
+  color: var(--kahve-koyu);
+  margin-bottom: 74px;
+}
+
+.bolum-kategori { margin-top: 40px; }
+.bolum-haber    { margin-top: 96px; }
+.bolum-yeni     { margin-top: 56px; }
+.bolum-tarif    { margin-top: 50px; }
+
+.bolum-kategori .bolum-baslik { margin-bottom: 82px; }
+.bolum-haber .bolum-baslik    { margin-bottom: 74px; }
+.bolum-yeni .bolum-baslik     { margin-bottom: 73px; }
+.bolum-tarif .bolum-baslik    { margin-bottom: 73px; }
+
+/* ---------- Kategoriler ---------- */
+.kategori-liste {
+  display: flex;
+  align-items: flex-start;
+  gap: 110px;
+}
+
+.kategori-kart {
+  position: relative;
+  display: block;
+  width: 237px;
+  height: 164px;
+  border-radius: 36px;
+  overflow: hidden;
+}
+
+.kategori-kart img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Etiketler görsellerin içinde hazır geliyorsa gizli kalır.
+   Görselde yazı yoksa aşağıdaki "display:none" satırını sil. */
+.kategori-etiket {
+  display: none;
+  position: absolute;
+  left: 14px;
+  bottom: 12px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+/* ---------- Haberler ve Fırsatlar ---------- */
+.afis-liste {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 0 0 0 4px;
+}
+
+.afis-liste a {
+  display: block;
+  border-radius: 40px;
+  overflow: hidden;
+}
+
+.afis-iyilik { width: 657px; }
+.afis-hediye { width: 640px; }
+
+.afis-liste img {
+  width: 100%;
+  height: auto;
+}
+
+/* ---------- Ürün kartları (ortak) ---------- */
+.urun-kart {
+  display: flex;
+  flex-direction: column;
+  width: 315px;
+  height: 437px;
+  padding-top: 60px;
+  background: var(--kart-zemin);
+  border-radius: 30px;
+}
+
+.urun-gorsel {
+  height: 190px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.urun-gorsel img {
+  max-width: 150px;
+  max-height: 190px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.urun-ad {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 52px;
+  margin-top: 16px;
+  padding: 0 20px;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 26px;
+  text-align: center;
+  color: var(--kahve-koyu);
+}
+
+.urun-alt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 42px;
+  margin-top: 30px;
+  padding: 0 22px 0 36px;
+}
+
+.urun-fiyat {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--kahve-koyu);
+  white-space: nowrap;
+}
+
+.sepete-ekle {
+  width: 118px;
+  height: 42px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* ---------- Yeni Çıkanlar ---------- */
+.yeni-liste {
+  display: flex;
+  gap: 149px;
+  padding-left: 117px;
+}
+
+/* ---------- Tarifler ve Kahve Atölyesi ---------- */
+.tarif {
+  display: flex;
+  align-items: flex-start;
+  padding-left: 4px;
+}
+
+.tarif-gorsel {
+  flex: 0 0 637px;
+}
+
+.tarif-gorsel img {
+  width: 637px;
+  height: 522px;
+  object-fit: cover;
+  border-radius: 90px;
+}
+
+.tarif-icerik {
+  margin-left: 89px;
+  padding-top: 55px;
+}
+
+.tarif-yazi {
+  font-size: 26px;
+  line-height: 48px;
+  color: #5A2D1B;
+  white-space: nowrap;
+}
+
+.tarif-butonlar {
+  display: flex;
+  align-items: center;
+  gap: 39px;
+  margin-top: 37px;
+}
+
+.tarif-buton {
+  width: 274px;
+  height: 62px;
+  font-size: 18px;
+}
+
+.tarif-link {
+  font-size: 28px;
+  color: #5A2D1B;
+  white-space: nowrap;
+}
+
+.tarif-link:hover {
+  color: var(--turuncu);
+}
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 149px;
+  margin-top: 112px;
+  padding: 0 46px 0 calc((100% - var(--konteyner)) / 2);
+  background: var(--footer-zemin);
+}
+
+.footer-menu {
+  display: flex;
+  align-items: center;
+  gap: 75px;
+}
+
+.footer-menu a {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--kahve-koyu);
+  white-space: nowrap;
+}
+
+.footer-menu a:hover {
+  color: #FFFFFF;
+}
+
+.footer-sosyal {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.footer-sosyal img {
+  height: 44px;
+  width: auto;
+}
+
+/* =========================================================
+   ÜRÜNLER SAYFASI
+   ========================================================= */
+.urunler-sayfa {
+  padding: 180px 0 270px;
+}
+
+.urun-izgara {
+  display: grid;
+  grid-template-columns: repeat(3, 315px);
+  column-gap: 96px;
+  row-gap: 123px;
+  justify-content: center;
+}
+
+/* =========================================================
+   SEPET SAYFASI
+   ========================================================= */
+.sepet-sayfa {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.sepet-bos {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.sepet-daire {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  background: #E8C3A0;
+}
+
+.sepet-daire img {
+  width: 100px;
+  height: auto;
+}
+
+.sepet-baslik {
+  margin-top: 41px;
+  font-size: 34px;
+  font-weight: 600;
+  line-height: 44px;
+  color: #20202F;
+}
+
+.sepet-aciklama {
+  margin-top: 19px;
+  font-size: 20px;
+  line-height: 26px;
+  color: #6B6B7B;
+}
+
+.sepet-buton {
+  width: 259px;
+  height: 69px;
+  margin-top: 37px;
+  font-size: 20px;
+}
+
+/* =========================================================
+   GİRİŞ / ÜYE OL SAYFASI
+   ========================================================= */
+.giris-sayfa {
+  padding-bottom: 200px;
+}
+
+.giris-konteyner {
+  width: 1238px;
+  margin: 0 auto;
+}
+
+.giris-ust {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  height: 146px;
+  border-bottom: 1px solid #222222;
+}
+
+.giris-uyelik {
+  padding-bottom: 13px;
+  font-size: 34px;
+  line-height: 40px;
+  color: #000000;
+}
+
+.giris-gecis {
+  position: absolute;
+  top: 61px;
+  right: 8px;
+  display: flex;
+  align-items: center;
+  height: 66px;
+}
+
+.giris-zaten {
+  padding-right: 21px;
+  font-size: 26px;
+  font-weight: 300;
+  color: #333333;
+  white-space: nowrap;
+}
+
+.giris-link {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  padding-left: 22px;
+  border-left: 1px solid #222222;
+  font-size: 26px;
+  font-weight: 500;
+  color: #000000;
+  white-space: nowrap;
+}
+
+.giris-form {
+  width: 400px;
+  margin: 100px 0 0 411px;
+}
+
+.giris-baslik {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 58px;
+  color: #000000;
+}
+
+.giris-alt-baslik {
+  margin-top: 9px;
+  font-size: 15px;
+  line-height: 20px;
+  color: #777777;
+}
+
+.alan {
+  margin-top: 17px;
+}
+
+.alan-ilk {
+  margin-top: 27px;
+}
+
+.alan label {
+  display: block;
+  padding-left: 4px;
+  margin-bottom: 11px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 26px;
+  color: #000000;
+}
+
+.alan input {
+  display: block;
+  width: 400px;
+  height: 52px;
+  padding: 0 20px;
+  border: 0;
+  border-radius: 16px;
+  background: #EEEEEE;
+  font-family: inherit;
+  font-size: 16px;
+  color: #000000;
+  outline: none;
+}
+
+.alan input:focus {
+  box-shadow: 0 0 0 2px var(--turuncu);
+}
+
+.alan-ipucu {
+  margin-top: 10px;
+  padding-left: 9px;
+  font-size: 12px;
+  line-height: 16px;
+  color: #777777;
+}
+
+.giris-buton {
+  display: flex;
+  width: 400px;
+  height: 59px;
+  margin: 27px 0 0 4px;
+  font-size: 20px;
+}
+
+.giris-not {
+  width: 400px;
+  margin: 27px 0 0 4px;
+  font-size: 12px;
+  line-height: 18px;
+  text-align: center;
+  color: #777777;
+}
+
+.giris-not > span {
+  display: block;
+  width: 240px;
+  margin: 0 auto;
+}
